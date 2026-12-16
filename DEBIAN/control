@@ -1,5 +1,5 @@
 Package: ubuntu-install
-Version: 1.2.3
+Version: 1.2.5
 Maintainer: Robert Key <robkey@mighty.co.za>
 Priority: optional
 Origon: Ubuntu
@@ -36,6 +36,7 @@ Recommends: build-essential,
 	printer-driver-postscript-hp,
 	system-config-printer-common,
 	system-config-printer-udev,
+	system-config-printer,
 	printer-driver-cups-pdf,
 	thunderbird,
 	thunderbirdconfig,
